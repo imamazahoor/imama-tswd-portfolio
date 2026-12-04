@@ -43,11 +43,10 @@ I'm very excited about this class since effective data visualization and communi
 ## Assignment 3&4: [Critique by Design](critique-by-design)
 Click [#MakeoverMonday Redesign](critique-by-design) to see my critique and redesign.
 
-## Final project
-Here it might be helpful to include a high-level description of your final project. 
+## Final project: Miles From Care: Where Pennsylvania's Safety Net Has Gaps
 [Part I](final-project-part-one)
 [Part II](final-project-part-two)
-Part III(final-project-part-three)
+[Part III](final-project-part-three)
 
 
 ## References
